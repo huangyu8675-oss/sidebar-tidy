@@ -1,0 +1,4 @@
+# sidebar-tidy bundle patch: inserts the plugin row into the web profile roster.
+- insert:
+    - id: sidebar-tidy
+      name: 'sidebar-tidy'

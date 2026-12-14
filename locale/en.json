@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar Tidy",
+    "description": "Keep the session list above the plugin row and cap the plugin row height with its own scroll."
+  }
+}
