@@ -1,5 +1,7 @@
 # sidebar-tidy
 
+> 🌐 English | [简体中文](README_zh.md)
+
 A small DSH web-sidebar bundle that keeps the session list above the plugin row and caps the plugin row height with its own scroll. With many plugins installed, the session list stays visible; plugin functions are untouched.
 
 ## What it does
